@@ -3,4 +3,13 @@ Welcome to **TreeLife**, your guid to leaning about the beauty, diversity, and i
 ......................................................................................................
 
 # About Us
-At **TreeLife**, we'er passionate about forests and green living
+
+At **TreeLife**, we'er passionate about forests and green living.
+
+Our mission is to:
+
+-Educate peolpe about the different types of trees.
+
+-Promote sustainable forestry.
+
+-Encourege reforestation projects.
